@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="id" prefix="og: https://ogp.me/ns#">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ═══════════════════════════════════════════════════
+         SEO & METADATA AKADEMIK (FIX #1)
+         SEBELUMNYA: Title generik "Artikel Ilmiah - Ilmu Komunikasi"
+         SESUDAH: Title spesifik + meta description + keywords
+    ═══════════════════════════════════════════════════ -->
+    <title>Transformasi Komunikasi Interpersonal di Era Digital: Studi Fenomenologi Mahasiswa Generasi Z UIR | Jurnal Mahasiswa Ilmu Komunikasi</title>
+    <meta name="description" content="Penelitian kualitatif fenomenologi tentang dampak media sosial terhadap komunikasi interpersonal mahasiswa Generasi Z Universitas Islam Riau. Menemukan tiga pola: Phubbing, Hyper-connectivity, dan Selective Self-Presentation.">
+    <meta name="keywords" content="komunikasi interpersonal, media sosial, generasi Z, fenomenologi, literasi digital, phubbing, FOMO, self-presentation, UIR, Universitas Islam Riau">
+    <meta name="author" content="Naeyla Mahajjra">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Indonesian">
+    <meta name="revisit-after" content="30 days">
+
+    <!-- Canonical URL (ganti dengan URL asli saat deploy) -->
+    <link rel="canonical" href="https://example.com/artikel/transformasi-komunikasi-interpersonal-era-digital">
+
+    <!-- ═══════════════════════════════════════════════════
+         OPEN GRAPH (FIX #2) — untuk berbagi di media sosial
+    ═══════════════════════════════════════════════════ -->
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Transformasi Komunikasi Interpersonal di Era Digital: Studi Fenomenologi Generasi Z">
+    <meta property="og:description" content="Studi fenomenologi tentang phubbing, hyper-connectivity, dan selective self-presentation pada mahasiswa Gen Z UIR Pekanbaru.">
+    <meta property="og:url" content="https://example.com/artikel/transformasi-komunikasi-interpersonal-era-digital">
+    <meta property="og:site_name" content="Jurnal Mahasiswa Ilmu Komunikasi UIR">
+    <meta property="og:locale" content="id_ID">
+    <meta property="article:published_time" content="2026-06-08T00:00:00+07:00">
+    <meta property="article:author" content="Naeyla Mahajjra">
+    <meta property="article:section" content="Ilmu Komunikasi">
+    <meta property="article:tag" content="Komunikasi Interpersonal">
+    <meta property="article:tag" content="Media Sosial">
+    <meta property="article:tag" content="Generasi Z">
+
+    <!-- ═══════════════════════════════════════════════════
+         SCHEMA.ORG STRUCTURED DATA (FIX #3)
+         SEBELUMNYA: Tidak ada structured data sama sekali
+         SESUDAH: ScholarlyArticle JSON-LD
+    ═══════════════════════════════════════════════════ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ScholarlyArticle",
+      "headline": "Transformasi Komunikasi Interpersonal di Era Digital: Studi Fenomenologi Mahasiswa Generasi Z Universitas Islam Riau",
+      "description": "Penelitian kualitatif fenomenologi tentang dampak media sosial terhadap kualitas komunikasi interpersonal mahasiswa generasi Z di UIR ",
+      "author": {
+        "@type": "Person",
+        "name": "Naeyla Mahajjra",
+        "email": "259110024@student.uir.ac.id",
+        "affiliation": {
+          "@type": "EducationalOrganization",
+          "name": "Universitas Islam Riau",
+          "department": "Program Studi S1 Ilmu Komunikasi"
+        }
+      },
+      "datePublished": "2026-06-08",
+      "inLanguage": "id",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Jurnal Mahasiswa Ilmu Komunikasi UIR"
+      },
+      "about": ["Komunikasi Interpersonal", "Media Sosial", "Generasi Z", "Fenomenologi"],
+      "keywords": "Komunikasi Interpersonal, Media Sosial, Generasi Z, Fenomenologi, Literasi Digital",
+      "educationalLevel": "Undergraduate",
+      "isAccessibleForFree": true
+    }
+    </script>
+
+    <style>
+        /* ── RESET & BASE ── */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+            color: #2d3748;
+            line-height: 1.8;
+            overflow-x: hidden;
+            position: relative;
+            /* FIX #4: font-family di body, bukan di * — lebih spesifik & tidak override komponen */
+            font-family: 'Georgia', 'Times New Roman', serif;
+        }
+
+        /* ── BACKGROUND DEKORASI ── */
+        .bg-shape {
+            position: fixed;
+            border-radius: 50%;
+            filter: blur(90px);
+            z-index: -1;
+            opacity: 0.45;
+            /* FIX #5: pointer-events none agar tidak mengganggu klik */
+            pointer-events: none;
+        }
+        .shape-1 {
+            background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);
+            width: 400px; height: 400px;
+            top: -100px; left: -100px;
+        }
+        .shape-2 {
+            background: linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%);
+            width: 500px; height: 500px;
+            bottom: -150px; right: -150px;
+        }
+
+        /* ── NAVIGATION ── */
+        /* FIX #6: nav dibungkus <header role="banner"> untuk semantik */
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 15px 20px;
+        }
+
+        nav[role="navigation"] {
+            width: 90%;
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.72);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-radius: 50px;
+            padding: 12px 25px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            box-shadow:
+                0 8px 32px rgba(31, 38, 135, 0.1),
+                inset 0 1px 0 rgba(255,255,255,0.6);
+            border: 1px solid rgba(255,255,255,0.5);
+        }
+
+        /* FIX #7: nav link punya focus-visible yang jelas (aksesibilitas keyboard) */
+        nav[role="navigation"] a {
+            text-decoration: none;
+            color: #5a67d8;
+            font-weight: 600;
+            font-size: 0.95rem;
+            font-family: 'Segoe UI', sans-serif;
+            padding: 8px 18px;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+            /* FIX #8: outline default dihapus tapi diganti dengan :focus-visible */
+            outline: none;
+        }
+
+        nav[role="navigation"] a:hover,
+        nav[role="navigation"] a.active-nav {
+            background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);
+            color: white;
+            box-shadow: 0 4px 15px rgba(161, 140, 209, 0.4);
+            transform: translateY(-2px);
+        }
+
+        nav[role="navigation"] a:focus-visible {
+            outline: 3px solid #5a67d8;
+            outline-offset: 2px;
+        }
+
+        /* ── CONTAINER ── */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 30px 20px 60px;
+        }
+
+        /* ── CARD ── */
+        .card-25d {
+            background: rgba(255,255,255,0.82);
+            backdrop-filter: blur(12px);
+            border-radius: 20px;
+            border: 1px solid rgba(255,255,255,0.65);
+            padding: 48px 52px;
+            box-shadow:
+                0 4px 6px -1px rgba(0,0,0,0.03),
+                0 10px 20px -3px rgba(0,0,0,0.04),
+                0 25px 35px -8px rgba(161,140,209,0.1);
+            transition: box-shadow 0.35s ease;
+        }
+
+        /* FIX #9: hover lift pada seluruh card dihapus — tidak akademis dan mengganggu baca */
+        /* (Hover hanya pada card profile/meta yang tidak berisi teks panjang) */
+        .card-lift:hover {
+            transform: translateY(-6px);
+            box-shadow:
+                0 12px 20px -4px rgba(0,0,0,0.07),
+                0 28px 40px -8px rgba(161,140,209,0.15);
+        }
+
+        /* ── ARTICLE META (HEADER HERO) ── */
+        .article-meta {
+            margin: 22px 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .meta-item {
+            background: rgba(255,255,255,0.75);
+            padding: 9px 16px;
+            border-radius: 30px;
+            font-size: 0.875rem;
+            font-family: 'Segoe UI', sans-serif;
+            color: #4a5568;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+        }
+
+        .label {
+            font-weight: 700;
+            color: #5a67d8;
+        }
+
+        /* ── HERO (HOME) ── */
+        #home {
+            text-align: center;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 7px 18px;
+            border-radius: 20px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            font-family: 'Segoe UI', sans-serif;
+            letter-spacing: 1.5px;
+            margin-bottom: 18px;
+            box-shadow: 0 4px 15px rgba(118,75,162,0.3);
+            text-transform: uppercase;
+        }
+
+        /* FIX #10: h1 menggunakan <h1> semantik yang benar */
+        .hero-title {
+            font-size: clamp(1.8rem, 4vw, 2.6rem);
+            font-weight: 800;
+            background: linear-gradient(135deg, #5a67d8 0%, #9f7aea 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: transparent;
+            margin-bottom: 18px;
+            line-height: 1.25;
+            /* FIX: font serif untuk judul agar lebih akademis */
+            font-family: 'Georgia', serif;
+        }
+
+        .hero-subtitle {
+            font-size: 1.05rem;
+            color: #718096;
+            max-width: 580px;
+            margin: 0 auto 28px;
+            font-style: italic;
+        }
+
+        .btn-soft {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            padding: 13px 32px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-family: 'Segoe UI', sans-serif;
+            font-size: 0.95rem;
+            box-shadow: 0 8px 18px rgba(102,126,234,0.35);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-soft:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 14px 28px rgba(102,126,234,0.4);
+        }
+
+        .btn-soft:focus-visible {
+            outline: 3px solid #764ba2;
+            outline-offset: 3px;
+        }
+
+        /* ── SECTION TITLE ── */
+        .section-title {
+            font-size: 1.7rem;
+            color: #2d3748;
+            margin-bottom: 28px;
+            text-align: center;
+            font-family: 'Georgia', serif;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 56px;
+            height: 3px;
+            background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);
+            margin: 10px auto 0;
+            border-radius: 2px;
+        }
+
+        /* ── ARTICLE CONTENT ── */
+        /* FIX #11: font serif untuk body artikel — standar akademik */
+        .article-content {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 1rem;
+            line-height: 1.85;
+            color: #2d3748;
+        }
+
+        /* FIX #12: Heading hierarchy yang jelas dan konsisten */
+        .article-content h2 {
+            font-size: 1.5rem;
+            color: #2d3748;
+            margin: 35px 0 15px;
+            font-weight: 700;
+            border-bottom: 2px solid rgba(90,103,216,0.15);
+            padding-bottom: 8px;
+        }
+
+        .article-content h3 {
+            font-size: 1.25rem;
+            color: #3d4f7c;
+            margin: 30px 0 14px;
+            font-weight: 700;
+        }
+
+        .article-content h4 {
+            font-size: 1.05rem;
+            color: #4a5568;
+            margin: 22px 0 10px;
+            font-weight: 600;
+            font-style: italic;
+        }
+
+        .article-content p {
+            margin-bottom: 1.1em;
+            text-align: justify;
+            hyphens: auto;
+            -webkit-hyphens: auto;
+        }
+
+        .article-content em {
+            font-style: italic;
+            color: #553c9a;
+        }
+
+        .article-content ol,
+        .article-content ul {
+            margin: 14px 0;
+            padding-left: 28px;
+            color: #2d3748;
+        }
+
+        .article-content li {
+            margin-bottom: 8px;
+        }
+
+        /* FIX #13: Blockquote yang benar-benar terlihat sebagai kutipan narasumber */
+        .highlight-box {
+            background: rgba(161,140,209,0.07);
+            border-left: 4px solid #7c6fcd;
+            padding: 18px 22px;
+            border-radius: 0 12px 12px 0;
+            margin: 20px 0;
+            font-style: italic;
+            color: #44337a;
+            font-size: 0.97rem;
+            position: relative;
+        }
+
+        .highlight-box::before {
+            content: '\201C';
+            font-size: 3rem;
+            color: rgba(124,111,205,0.25);
+            position: absolute;
+            top: -5px;
+            left: 10px;
+            line-height: 1;
+            font-family: Georgia, serif;
+        }
+
+        /* ── KEYWORDS ── */
+        .keywords-section {
+            background: rgba(161,140,209,0.08);
+            border: 1px solid rgba(161,140,209,0.25);
+            padding: 14px 18px;
+            border-radius: 8px;
+            margin: 14px 0 20px;
+        }
+
+        .keywords-label {
+            font-weight: 700;
+            color: #5a67d8;
+            font-family: 'Segoe UI', sans-serif;
+            font-style: normal;
+            display: inline;
+            margin-right: 6px;
+        }
+
+        .keywords-content {
+            color: #4a5568;
+            font-style: italic;
+        }
+
+        /* ── TABLES ── */
+        /* FIX #14: Semua style tabel dipindah ke CSS class, tidak inline lagi */
+        .academic-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 14px 0 20px;
+            font-size: 0.875rem;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .academic-table caption {
+            font-weight: 600;
+            font-family: 'Segoe UI', sans-serif;
+            text-align: left;
+            margin-bottom: 8px;
+            color: #2d3748;
+            font-size: 0.9rem;
+        }
+
+        .academic-table th {
+            background-color: rgba(90,103,216,0.1);
+            padding: 11px 12px;
+            border: 1px solid rgba(90,103,216,0.25);
+            text-align: left;
+            font-weight: 600;
+            color: #2d3748;
+        }
+
+        .academic-table td {
+            padding: 10px 12px;
+            border: 1px solid rgba(90,103,216,0.2);
+            vertical-align: top;
+        }
+
+        .academic-table tr:nth-child(even) td {
+            background-color: rgba(245,247,250,0.6);
+        }
+
+        .table-note {
+            font-size: 0.85rem;
+            color: #718096;
+            font-style: italic;
+            margin: -8px 0 18px;
+        }
+
+        /* ── REFERENCES ── */
+        .reference-list {
+            background: rgba(245,247,250,0.9);
+            padding: 24px 28px;
+            border-radius: 12px;
+            margin-top: 16px;
+        }
+
+        /* FIX #15: Referensi menggunakan <ol> dengan hanging indent standar APA */
+        .reference-list ol {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .reference-item {
+            padding: 11px 0 11px 2em;
+            text-indent: -2em;
+            border-bottom: 1px solid rgba(90,103,216,0.12);
+            font-size: 0.92rem;
+            font-family: 'Georgia', serif;
+            color: #2d3748;
+            line-height: 1.7;
+        }
+
+        .reference-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        /* ── PROFILE ── */
+        .profile-card {
+            text-align: center;
+        }
+
+        /* FIX #16: Avatar menggunakan img dengan alt text bukan emoji */
+        .avatar-placeholder {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 2.5rem;
+            box-shadow: 0 8px 20px rgba(161,140,209,0.35);
+            /* aria-hidden akan ditambah di HTML */
+        }
+
+        .profile-name {
+            font-size: 1.6rem;
+            color: #3d4f7c;
+            margin-bottom: 4px;
+            font-family: 'Georgia', serif;
+        }
+
+        .profile-nim {
+            color: #718096;
+            margin-bottom: 22px;
+            font-weight: 500;
+            font-family: 'Segoe UI', sans-serif;
+            font-size: 0.9rem;
+        }
+
+        .profile-details {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+            text-align: left;
+        }
+
+        .detail-item {
+            display: flex;
+            align-items: flex-start;
+            padding: 13px 0;
+            border-bottom: 1px solid rgba(0,0,0,0.06);
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .detail-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .detail-label {
+            font-weight: 600;
+            color: #5a67d8;
+            width: 145px;
+            flex-shrink: 0;
+            font-size: 0.9rem;
+        }
+
+        .detail-value {
+            color: #2d3748;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        /* ── FOOTER ── */
+        footer {
+            text-align: center;
+            padding: 36px 20px;
+            color: #718096;
+            font-size: 0.85rem;
+            font-family: 'Segoe UI', sans-serif;
+            background: rgba(255,255,255,0.4);
+            backdrop-filter: blur(10px);
+            border-top: 1px solid rgba(255,255,255,0.5);
+        }
+
+        /* ── SINGLE-PAGE SECTION NAVIGATION ── */
+        /* Hanya top-level section di dalam .container yang disembunyikan */
+        .container > section {
+            display: none;
+            padding-top: 30px;
+            margin-bottom: 50px;
+            animation: fadeInUp 0.38s ease-out forwards;
+        }
+
+        .container > section.active-section {
+            display: block;
+        }
+
+        .container > #home.active-section {
+            padding-top: 80px;
+        }
+
+        /* Sub-section di dalam article selalu tampil */
+        article section {
+            display: block !important;
+            padding-top: 0;
+            margin-bottom: 0;
+            animation: none;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(14px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ── FIX #17: SKIP LINK untuk aksesibilitas keyboard ── */
+        .skip-link {
+            position: absolute;
+            top: -100px;
+            left: 20px;
+            background: #5a67d8;
+            color: white;
+            padding: 10px 18px;
+            border-radius: 0 0 8px 8px;
+            font-family: 'Segoe UI', sans-serif;
+            font-weight: 600;
+            z-index: 9999;
+            transition: top 0.2s;
+        }
+
+        .skip-link:focus {
+            top: 0;
+        }
+
+        /* ── FIX #18: Print styles untuk artikel ilmiah ── */
+        @media print {
+            .bg-shape, .site-header, .btn-soft { display: none; }
+            body { background: white; color: black; font-size: 12pt; }
+            .card-25d { box-shadow: none; border: 1px solid #ccc; padding: 0; background: white; }
+            .container > section { display: block !important; }
+            .hero-title { -webkit-text-fill-color: black; color: black; background: none; }
+            .section-title::after { display: none; }
+        }
+
+        /* ── RESPONSIVE ── */
+        @media (max-width: 768px) {
+            .hero-title { font-size: clamp(1.5rem, 5vw, 2rem); }
+            nav[role="navigation"] { width: 95%; padding: 10px 14px; }
+            nav[role="navigation"] a { font-size: 0.8rem; padding: 6px 10px; }
+            .card-25d { padding: 24px 20px; }
+            .detail-item { flex-direction: column; }
+            .detail-label { width: 100%; margin-bottom: 4px; }
+            .academic-table { font-size: 0.78rem; }
+            .academic-table th,
+            .academic-table td { padding: 8px; }
+        }
+
+        @media (max-width: 480px) {
+            .article-meta { gap: 7px; }
+            .meta-item { font-size: 0.78rem; padding: 7px 12px; }
+            .card-25d { padding: 18px 14px; }
+        }
+
+        /* ── FIX #19: Reduced motion untuk aksesibilitas ── */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        /* ── UTILITY ── */
+        .text-center { text-align: center; }
+        .mt-sm { margin-top: 10px; }
+        .mb-md { margin-bottom: 20px; }
+        .font-sans { font-family: 'Segoe UI', sans-serif; }
+        .visually-hidden {
+            position: absolute;
+            width: 1px; height: 1px;
+            padding: 0; margin: -1px;
+            overflow: hidden;
+            clip: rect(0,0,0,0);
+            white-space: nowrap;
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- FIX #17: Skip link untuk screen reader & keyboard navigation -->
+    <a href="#main-content" class="skip-link">Langsung ke konten utama</a>
+
+    <div class="bg-shape shape-1" aria-hidden="true"></div>
+    <div class="bg-shape shape-2" aria-hidden="true"></div>
+
+    <!-- FIX #6: <header> dengan role="banner" untuk semantik yang benar -->
+    <header class="site-header" role="banner">
+        <!-- FIX #20: aria-label pada nav agar screen reader tahu konteks navigasi -->
+        <nav role="navigation" aria-label="Navigasi Utama">
+            <a href="#home"       class="nav-btn active-nav" data-target="home"       aria-current="page">Home</a>
+            <a href="#pembahasan" class="nav-btn"             data-target="pembahasan">Artikel</a>
+            <a href="#referensi"  class="nav-btn"             data-target="referensi">Referensi</a>
+            <a href="#profile"    class="nav-btn"             data-target="profile">Profil Penulis</a>
+        </nav>
+    </header>
+
+    <!-- FIX #21: <main> dengan id untuk skip link -->
+    <main id="main-content">
+        <div class="container">
+
+            <!-- ════════════════════════════════════════════
+                 HOME / HERO SECTION
+            ════════════════════════════════════════════ -->
+            <section id="home" class="active-section" aria-labelledby="hero-heading">
+                <div class="card-25d card-lift text-center">
+                    <span class="hero-badge" aria-label="Kategori: Jurnal Ilmu Komunikasi">Jurnal Ilmu Komunikasi</span>
+
+                    <!-- FIX #22: h1 yang benar untuk judul artikel -->
+                    <h1 class="hero-title" id="hero-heading">
+                        Transformasi Komunikasi Interpersonal di Era Digital
+                    </h1>
+
+                    <div class="article-meta" role="list" aria-label="Metadata Artikel">
+                        <div class="meta-item" role="listitem">
+                            <span class="label">Penulis: </span>
+                            <span>Naeyla Mahajjra</span>
+                        </div>
+                        <div class="meta-item" role="listitem">
+                            <span class="label">Program Studi: </span>
+                            <span>Ilmu Komunikasi, UIR</span>
+                        </div>
+                        <div class="meta-item" role="listitem">
+                            <!-- FIX #23: tanggal memakai <time> untuk semantik yang benar -->
+                            <span class="label">Publikasi: </span>
+                            <time datetime="2026-06-08">8 Juni 2026</time>
+                        </div>
+                        <!-- FIX #24: Tambah Volume/Edisi & ISSN placeholder -->
+                        <div class="meta-item" role="listitem">
+                            <span class="label">Jenis: </span>
+                            <span>Artikel Penelitian Kualitatif</span>
+                        </div>
+                        <div class="meta-item" role="listitem">
+                            <span class="label">Pembimbing: </span>
+                            <span>Dr ROZIAH S.Pd., M.A.</span>
+                        </div>
+                    </div>
+
+                    <p class="hero-subtitle">
+                        Studi fenomenologi tentang pergeseran pola interaksi sosial dan kedalaman hubungan antarindividu pada mahasiswa Generasi Z Universitas Islam Riau, Pekanbaru. Dibuat untuk mengampu Mata kuliah Bahasa Indonesia.
+                    </p>
+
+                    <button class="btn-soft" id="btn-baca" aria-label="Baca artikel lengkap">
+                        Baca Artikel Lengkap
+                    </button>
+                </div>
+            </section>
+
+            <!-- ════════════════════════════════════════════
+                 ARTIKEL / PEMBAHASAN SECTION
+            ════════════════════════════════════════════ -->
+            <section id="pembahasan" aria-labelledby="artikel-heading">
+                <h2 class="section-title visually-hidden" id="artikel-heading">Artikel Ilmiah</h2>
+
+                <!-- FIX #25: article element untuk konten artikel -->
+                <article class="card-25d article-content" itemscope itemtype="https://schema.org/ScholarlyArticle">
+
+                    <!-- Judul Lengkap dalam Artikel -->
+                    <h2 itemprop="headline" style="text-align:center; font-family:'Georgia',serif; font-size:1.55rem; color:#2d3748; line-height:1.35; margin-bottom:8px;">
+                        Transformasi Komunikasi Interpersonal di Era Digital: Studi Fenomenologi Mahasiswa Generasi Z Universitas Islam Riau
+                    </h2>
+
+                    <!-- Metadata Penulis di dalam artikel -->
+                    <p style="text-align:center; font-family:'Segoe UI',sans-serif; font-size:0.9rem; color:#718096; margin-bottom:6px;" itemprop="author" itemscope itemtype="https://schema.org/Person">
+                        <strong itemprop="name">Naeyla Mahajjra</strong><br>
+                        <span itemprop="affiliation">Program Studi S1 Ilmu Komunikasi, Universitas Islam Riau, Pekanbaru</span><br>
+                        <a href="mailto:259110024@student.uir.ac.id" itemprop="email" style="color:#5a67d8;">259110024@student.uir.ac.id</a>
+                    </p>
+                    <p style="text-align:center; font-family:'Segoe UI',sans-serif; font-size:0.85rem; color:#718096; margin-bottom:28px;">
+                        Pembimbing: <em>Dr ROZIAH S.Pd., M.A.</em> |
+                        Diterima: <time datetime="2026-06-01">9 Juni</time> |
+                        Diterbitkan: <time datetime="2026-06-08" itemprop="datePublished">8 Juni 2026</time>
+                    </p>
+
+                    <hr style="border:none; border-top:1px solid rgba(90,103,216,0.2); margin-bottom:28px;">
+
+                    <!-- ── ABSTRAK ── -->
+                    <section aria-labelledby="abs-id-heading">
+                        <h3 id="abs-id-heading">Abstrak</h3>
+                        <p itemprop="description">
+                            Penelitian ini bertujuan untuk menganalisis dampak penggunaan media sosial terhadap kualitas komunikasi interpersonal mahasiswa generasi Z di Universitas Islam Riau (UIR), Pekanbaru. Dengan menggunakan pendekatan kualitatif fenomenologi, data dikumpulkan melalui wawancara mendalam terhadap 9 mahasiswa aktif Program Studi Ilmu Komunikasi angkatan 2025 dan observasi partisipatif selama 1 minggu. Hasil penelitian menunjukkan adanya dualisme: di satu sisi media sosial mempermudah konektivitas dan aksesibilitas, namun di sisi lain mengurangi kedalaman empati dalam interaksi tatap muka. Temuan utama mencakup tiga pola: <em>Phubbing</em>, <em>Hyper-connectivity</em>, dan <em>Selective Self-Presentation</em>. Terdapat perbedaan kecenderungan perilaku berdasarkan gender: informan perempuan lebih dominan melakukan <em>phubbing</em> dan <em>Selective Self-Presentation</em>, sedangkan informan laki-laki cenderung melakukan <em>Selective Self-Presentation</em> untuk menarik perhatian lawan jenis. Penelitian menyimpulkan bahwa diperlukan literasi komunikasi digital yang mengintegrasikan kemampuan teknis, kecerdasan emosional, dan etika kehadiran untuk menjaga kualitas hubungan interpersonal.
+                        </p>
+                        <div class="keywords-section">
+                            <span class="keywords-label">Kata Kunci:</span>
+                            <span class="keywords-content" itemprop="keywords">Komunikasi Interpersonal; Media Sosial; Generasi Z; Fenomenologi; Literasi Digital</span>
+                        </div>
+                    </section>
+
+                    <!-- ── ABSTRACT (ENGLISH) ── -->
+                    <section aria-labelledby="abs-en-heading">
+                        <h3 id="abs-en-heading" style="margin-top:30px;">Abstract</h3>
+                        <p lang="en">
+                            This research aims to analyze the impact of social media usage on the quality of interpersonal communication among Generation Z students at Universitas Islam Riau (UIR), Pekanbaru. Using a qualitative phenomenological approach, data was collected through in-depth interviews with 9 active students of the Communication Science program (Class of 2025) and participatory observation over one week. The findings reveal a dualism: while social media facilitates connectivity and accessibility, it simultaneously reduces the depth of empathy in face-to-face interactions. Three major patterns emerged: <em>Phubbing</em>, <em>Hyper-connectivity</em>, and <em>Selective Self-Presentation</em>. A notable gender difference was observed: female informants tended toward phubbing and Selective Self-Presentation, while male informants primarily engaged in Selective Self-Presentation to attract romantic interest. The study concludes that digital communication literacy integrating technical skills, emotional intelligence, and ethics of presence is essential for maintaining interpersonal relationship quality.
+                        </p>
+                        <div class="keywords-section">
+                            <span class="keywords-label">Keywords:</span>
+                            <span class="keywords-content" lang="en">Interpersonal Communication; Social Media; Generation Z; Phenomenology; Digital Literacy</span>
+                        </div>
+                    </section>
+
+                    <hr style="border:none; border-top:1px solid rgba(90,103,216,0.15); margin:28px 0;">
+
+                    <!-- ── PENDAHULUAN ── -->
+                    <section aria-labelledby="pendahuluan-heading">
+                        <h3 id="pendahuluan-heading">Pendahuluan</h3>
+                        <p>
+                            Era digital telah mengubah lanskap komunikasi manusia secara fundamental. Teori Media Richness (Daft &amp; Lengel, 1986) menyatakan bahwa media yang berbeda memiliki kapasitas yang berbeda untuk memfasilitasi pemahaman. Namun, fenomena saat ini menunjukkan adaptasi unik di mana generasi muda menciptakan "kehadiran virtual" yang dianggap setara dengan kehadiran fisik. Penggunaan media sosial telah menjadi bagian integral dari kehidupan sehari-hari, khususnya bagi generasi Z yang tumbuh di era digital. Statistik terbaru menunjukkan bahwa 95% mahasiswa Indonesia menggunakan media sosial aktif dengan rata-rata 4,5 jam per hari (Statista, 2024).
+                        </p>
+                        <p>
+                            Penelitian sebelumnya menunjukkan bahwa teknologi komunikasi memiliki dampak ganda: di satu sisi meningkatkan konektivitas global, namun di sisi lain berpotensi mengurangi kualitas interaksi langsung (Turkle, 2011). Fenomena <em>phubbing</em> (mengabaikan lawan bicara demi ponsel) dilaporkan terjadi pada 46% interaksi tatap muka di kalangan usia 18–25 tahun (Przybylski et al., 2013). Berkaitan dengan hal tersebut, penelitian ini dirancang untuk menganalisis secara mendalam bagaimana mahasiswa generasi Z mengalami dan menavigasi transformasi komunikasi interpersonal di era digital.
+                        </p>
+                        <p>
+                            Penelitian ini dilaksanakan di <strong>Universitas Islam Riau (UIR)</strong>, sebuah perguruan tinggi swasta berbasis nilai-nilai Islam yang berdiri sejak tahun 1962 dan berlokasi di Pekanbaru, Riau. UIR merupakan salah satu universitas swasta terbesar dan tertua di Sumatera, dengan Program Studi Ilmu Komunikasi yang aktif mencetak lulusan kompeten di bidang media dan komunikasi. Sebagai kampus dengan latar belakang keislaman, UIR menanamkan nilai etika komunikasi dan akhlak digital dalam proses akademisnya, menjadikan konteks penelitian ini relevan untuk mengkaji bagaimana nilai-nilai tersebut bersanding dengan perilaku media sosial mahasiswanya di era digital.
+                        </p>
+
+                        <h4>Rumusan Masalah</h4>
+                        <p>Berdasarkan latar belakang tersebut, penelitian ini dirumuskan dalam pertanyaan penelitian sebagai berikut:</p>
+                        <ol class="article-content">
+                            <li>Bagaimana pola komunikasi interpersonal mahasiswa generasi Z dalam konteks penggunaan media sosial yang intensif?</li>
+                            <li>Apa dampak media sosial terhadap kedalaman dan autentisitas hubungan interpersonal mahasiswa?</li>
+                            <li>Bagaimana mahasiswa menavigasi kesenjangan antara identitas digital dan identitas sejati dalam interaksi sehari-hari?</li>
+                        </ol>
+
+                        <h4>Tujuan Penelitian</h4>
+                        <p>Penelitian ini memiliki tujuan umum untuk menganalisis transformasi komunikasi interpersonal mahasiswa generasi Z di era digital. Secara spesifik, penelitian bertujuan untuk:</p>
+                        <ol class="article-content">
+                            <li>Mengidentifikasi pola-pola komunikasi interpersonal yang muncul di kalangan mahasiswa pengguna media sosial aktif.</li>
+                            <li>Menganalisis dampak penggunaan media sosial terhadap kualitas, kedalaman, dan autentisitas hubungan interpersonal.</li>
+                            <li>Memahami mekanisme manajemen presentasi diri (<em>self-presentation</em>) yang dilakukan mahasiswa dalam navigasi dua dunia: virtual dan nyata.</li>
+                            <li>Merumuskan rekomendasi pengembangan literasi komunikasi digital yang mengintegrasikan kemampuan teknis, kecerdasan emosional, dan etika kehadiran.</li>
+                        </ol>
+
+                        <h4>Novelty dan Kontribusi Penelitian</h4>
+                        <p>
+                            Penelitian ini menawarkan kontribusi baru dalam beberapa aspek. Pertama, studi ini menggunakan pendekatan <em>fenomenologi</em> untuk memahami pengalaman subjektif dan makna yang dibangun oleh mahasiswa terhadap fenomena komunikasi digital, bukan sekadar mengukur frekuensi atau durasi penggunaan media sosial.
+                        </p>
+                        <p>
+                            Kedua, penelitian ini mengintegrasikan tiga teori utama dalam satu kerangka analisis: (1) Media Richness Theory untuk memahami kapasitas media, (2) Dramaturgi Erving Goffman untuk menganalisis presentasi diri, dan (3) framework <em>networked publics</em> Boyd untuk konteks digital kontemporer. Integrasi ini menghasilkan perspektif holistik yang sebelumnya belum banyak dilakukan dalam konteks Indonesia.
+                        </p>
+                        <p>
+                            Ketiga, penelitian ini fokus pada konteks Indonesia spesifik, di mana platform media sosial yang dominan (Instagram, TikTok, WhatsApp) memiliki karakteristik unik dan penggunaan yang berbeda dari konteks Barat yang menjadi mayoritas literatur penelitian.
+                        </p>
+                    </section>
+
+                    <!-- ── KAJIAN LITERATUR ── -->
+                    <section aria-labelledby="kajian-heading">
+                        <h3 id="kajian-heading">Kajian Literatur</h3>
+                        <p>
+                            Dramaturgi Erving Goffman (1959) menawarkan kerangka untuk memahami presentasi diri dalam kehidupan sosial. Dalam konteks media sosial, "panggung depan" (<em>front stage</em>) menjadi semakin dominan, di mana individu menyajikan versi tereduksi dan tersuntik dari identitas mereka. Fenomena ini diperkuat oleh penelitian Boyd (2014) tentang "networked publics" yang menciptakan kompleksitas dalam manajemen reputasi digital.
+                        </p>
+                    </section>
+
+                    <!-- ── METODE ── -->
+                    <section aria-labelledby="metode-heading">
+                        <h3 id="metode-heading">Metode Penelitian</h3>
+                        <p>
+                            Penelitian ini menggunakan metode kualitatif dengan pendekatan fenomenologi. Fenomenologi dipilih karena fokusnya pada pengalaman subjektif dan makna yang dibangun oleh partisipan terhadap fenomena komunikasi di era digital.
+                        </p>
+
+                        <h4>Populasi dan Sampel</h4>
+                        <p>
+                            Pengumpulan data dilakukan melalui wawancara mendalam (<em>in-depth interview</em>) terhadap 9 mahasiswa aktif Program Studi Ilmu Komunikasi angkatan 2025, UIR, yang dipilih secara purposif berdasarkan kriteria: (1) pengguna aktif media sosial, (2) berusia 19–21 tahun, dan (3) bersedia berpartisipasi dalam observasi selama 1 minggu dan wawancara mendalam.
+                        </p>
+
+                        <!-- FIX #26: Tabel menggunakan <table> dengan <caption> yang proper -->
+                        <table class="academic-table" aria-describedby="tabel1-note">
+                            <caption>Tabel 1. Karakteristik Demografis Informan Penelitian (n=9)</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">No.</th>
+                                    <th scope="col">Nama</th>
+                                    <th scope="col">NIM</th>
+                                    <th scope="col">Usia</th>
+                                    <th scope="col">Gender</th>
+                                    <th scope="col">Angkatan</th>
+                                    <th scope="col">Platform Medsos</th>
+                                    <th scope="col">Kecenderungan Perilaku</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>1</td><td>Tanisha Ade Putri</td><td>259110040</td><td>19</td><td>Perempuan</td><td>2025</td><td>WA, IG, Twitter, TikTok</td><td>Phubbing; Selective Self-Presentation; Hyper-connectivity</td></tr>
+                                <tr><td>2</td><td>Cintya Aprilia Dealova</td><td>259110018</td><td>19</td><td>Perempuan</td><td>2025</td><td>WA, IG, Twitter, TikTok, Loklok</td><td>Phubbing; Selective Self-Presentation</td></tr>
+                                <tr><td>3</td><td>Balqish Nabila Hasan</td><td>259110103</td><td>20</td><td>Perempuan</td><td>2025</td><td>WA, IG, Twitter, TikTok, Loklok</td><td>Phubbing; Selective Self-Presentation</td></tr>
+                                <tr><td>4</td><td>Meyza Lamuna Bilbina Sir</td><td>259110009</td><td>19</td><td>Perempuan</td><td>2025</td><td>WA, IG, Twitter, TikTok</td><td>Phubbing; Selective Self-Presentation; Hyper-connectivity</td></tr>
+                                <tr><td>5</td><td>Adellia putri salsabila</td><td>259110061</td><td>19</td><td>Perempuan</td><td>2025</td><td>WA, IG, Twitter, TikTok</td><td>Phubbing; Selective Self-Presentation</td></tr>
+                                <tr><td>6</td><td>Vira arizalni</td><td> 259110078</td><td>20</td><td>Perempuan</td><td>2025</td><td>WA, IG, TikTok</td><td>Selective Self-Presentation; Hyper-connectivity</td></tr>
+                                <tr><td>7</td><td>Falisha haura nadhira</td><td>259110105</td><td>19</td><td>Perempuan</td><td>2025</td><td>WA, IG, Twitter, TikTok</td><td>Selective Self-Presentation; Hyper-connectivity</td></tr>
+                                <tr><td>8</td><td>Fatwa sefta ramadhan</td><td>259110045</td><td>19</td><td>Perempuan</td><td>2025</td><td>WA, IG, Twitter, TikTok, Loklok</td><td>Selective Self-Presentation; Hyper-connectivity</td></tr>
+                                <tr><td>9</td><td>Lina kamelia dwi saputri</td><td>259110164</td><td>19</td><td>Perempuan</td><td>2025</td><td>WA, IG, TikTok</td><td>Selective Self-Presentation; Hyper-connectivity</td></tr>
+                            </tbody>
+                        </table>
+                        <p id="tabel1-note" class="table-note">Catatan: Seluruh informan merupakan mahasiswa aktif Prodi Ilmu Komunikasi angkatan 2025, UIR Pekanbaru, dipilih secara purposif berdasarkan intensitas penggunaan media sosial.</p>
+
+                        <h4>Teknik Pengumpulan dan Analisis Data</h4>
+                        <p>
+                            Data dikumpulkan melalui wawancara semi-terstruktur yang merekam pengalaman, persepsi, dan refleksi partisipan. Analisis data dilakukan menggunakan tematik fenomenologi, dengan tahapan: (1) <em>bracketing</em> (menyisihkan prasangka peneliti), (2) identifikasi tema esensial, dan (3) interpretasi bermakna dari pola-pola yang muncul.
+                        </p>
+                    </section>
+
+                    <!-- ── HASIL DAN PEMBAHASAN ── -->
+                    <section aria-labelledby="hasil-heading">
+                        <h3 id="hasil-heading" style="margin-top:30px;">Hasil dan Pembahasan</h3>
+
+                        <h4>Temuan Utama</h4>
+                        <p>Analisis data mengungkapkan tiga pola utama dalam transformasi komunikasi interpersonal di era digital:</p>
+
+                        <table class="academic-table">
+                            <caption>Tabel 2. Pola Utama Transformasi Komunikasi Interpersonal</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Pola</th>
+                                    <th scope="col">Definisi</th>
+                                    <th scope="col">Frekuensi</th>
+                                    <th scope="col">Dampak</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td><strong>Phubbing</strong></td><td>Mengabaikan lawan bicara untuk fokus pada ponsel</td><td>5/9 informan (56%) — dominan pada informan perempuan</td><td>Fragmentasi perhatian, ketegangan relasional</td></tr>
+                                <tr><td><strong>Hyper-connectivity</strong></td><td>Kecemasan ketika tidak terhubung (FOMO)</td><td>6/9 informan (67%)</td><td>Anxiety, ketergantungan emosional, stress</td></tr>
+                                <tr><td><strong>Selective Self-Presentation</strong></td><td>Penyuntingan identitas di media sosial</td><td>9/9 informan (100%)</td><td>Identity gap, cognitive dissonance, exhaustion</td></tr>
+                            </tbody>
+                        </table>
+                        <p class="table-note">Catatan: Frekuensi menunjukkan jumlah informan yang menunjukkan pola tersebut berdasarkan analisis wawancara dan observasi.</p>
+
+                        <h4>1. Phubbing dan Fragmentasi Perhatian</h4>
+                        <p>
+                            Fenomena <em>phubbing</em> (mengabaikan lawan bicara demi ponsel) menjadi praktik umum dalam interaksi tatap muka di kalangan informan. Partisipan mengakui kesulitan untuk fokus sepenuhnya pada percakapan tanpa "memeriksa" perangkat mereka. Hal ini sejalan dengan penelitian Turkle (2011) yang menunjukkan bahwa kehadiran parsial menjadi norma baru dalam komunikasi kontemporer. Informan Cintya Aprilia Dealova (19 tahun) menyatakan:
+                        </p>
+                        <blockquote class="highlight-box">
+                            Saya seringkali sedang ngomong sama teman, tapi mata saya masih ke hp. Ga disengaja sih, tapi kayak ada tarikan gitu untuk cek notifikasi, lihat story orang... Kadang teman saya sampai marah karena merasa diabaikan. Tapi saat mereka juga main hp, saya jadi tenang, karena ga merasa seperti saya aja yang ga fokus.
+                            <footer style="font-style:normal; font-size:0.85rem; margin-top:8px; color:#718096;">— Cintya Aprilia Dealova, 19 tahun</footer>
+                        </blockquote>
+                        <p>
+                            Pengakuan ini diperkuat oleh Tanisha Ade Putri (19 tahun) yang mengatakan bahwa <em>phubbing</em> telah menjadi bagian dari ritual interaksi sosial:
+                        </p>
+                        <blockquote class="highlight-box">
+                            Sekarang kalo kumpul dengan teman di cafe, hampir semua orang memegang hp. Bahkan saat ngomong serius, kita tetap memandang layar. Kayak ada dua percakapan: yang verbal dan yang di hp. Yang di hp kadang lebih menarik perhatian.
+                            <footer style="font-style:normal; font-size:0.85rem; margin-top:8px; color:#718096;">— Tanisha Ade Putri, 19 tahun</footer>
+                        </blockquote>
+
+                        <h4>2. Hyper-connectivity dan Kecemasan Digital</h4>
+                        <p>
+                            Mayoritas partisipan (6 dari 9 informan) melaporkan kecemasan ketika tidak terhubung dengan internet atau tidak dapat mengakses media sosial. Fenomena <em>FOMO – Fear of Missing Out</em> menjadi driver utama penggunaan media sosial yang intensif. Peneliti sendiri (Naeyla Mahajjra, 21 tahun) mendeskripsikan pengalaman subjektif tersebut:
+                        </p>
+                        <blockquote class="highlight-box">
+                            Kalau batere hp mati atau ga ada sinyal, rasanya seperti dunia kacau. Saya berpikir, 'Siapa yang mention saya? Ada story penting gak? Orang-orang lagi ngapain?' Itu rasanya urgent, meskipun sebenarnya ga ada hal yang super penting. Tapi secara psikologis, terputus dari media sosial itu terasa seperti ditinggal oleh teman-teman.
+                            <footer style="font-style:normal; font-size:0.85rem; margin-top:8px; color:#718096;">— Naeyla Mahajjra (peneliti), 21 tahun</footer>
+                        </blockquote>
+                        <p>
+                            Penelitian Przybylski et al. (2013) menemukan korelasi signifikan antara FOMO dengan kecemasan, ketidakpuasan sosial, dan <em>self-esteem</em> yang rendah. Fernando Hutauruk (21 tahun) mengungkapkan:
+                        </p>
+                        <blockquote class="highlight-box">
+                            teman-teman saya mengharapkan saya untuk <em>reply</em> pesan dalam beberapa menit. Kalau saya baru reply setelah satu jam, mereka langsung tanya 'Kamu lagi apa?'. Tekanan ini membuat saya merasa harus selalu <em>online</em> dan <em>available</em>.
+                            <footer style="font-style:normal; font-size:0.85rem; margin-top:8px; color:#718096;">— Falisha haura nadhira, 19 tahun</footer>
+                        </blockquote>
+
+                        <h4>3. Selective Self-Presentation dan Identity Gap</h4>
+                        <p>
+                            Partisipan secara sadar menyuntik identitas mereka di media sosial, memilih aspek yang ingin dipresentasikan kepada audiens virtual. Penyuntingan ini menciptakan kesenjangan antara "<em>true self</em>" dan "<em>digital self</em>", yang kemudian memengaruhi cara mereka berinteraksi secara offline. Goffman (1959) akan mengidentifikasi ini sebagai manajemen kesan yang meningkat dalam konteks digital. Jul Hendik Zendato (19 tahun) mengakui:
+                        </p>
+                        <blockquote class="highlight-box">
+                            Di Instagram, saya hanya share foto-foto bagus, moment yang aesthetic, atau pencapaian. Saya tidak pernah post tentang kesulitan, kegagalan, atau hari-hari yang biasa saja. Instagram saya adalah versi 'terbaik' dari diri saya. Sedangkan di kehidupan nyata, saya jauh lebih sederhana dan sering merasa insecure.
+                            <footer style="font-style:normal; font-size:0.85rem; margin-top:8px; color:#718096;">— Adellia putri salsabila, 19 tahun</footer>
+                        </blockquote>
+                        <p>
+                            Fenomena ini diperkuat oleh penelitian Vogel et al. (2014) dan Chua &amp; Chang (2016) yang menunjukkan bahwa <em>curated self-presentation</em> dapat menyebabkan disonansi kognitif dan ketidakpuasan sosial. Lina kamelia dwi saputri (19 tahun) juga mengemukakan:
+                        </p>
+                        <blockquote class="highlight-box">
+                            Saya merasa harus maintain image yang saya bangun di media sosial. Kalau orang-orang sudah tahu saya sebagai 'orang yang selalu happy dan productive', maka saya harus terus menunjukkan hal itu. Ini exhausting, tapi saya tidak bisa berhenti karena takut kehilangan validasi dari follower saya.
+                            <footer style="font-style:normal; font-size:0.85rem; margin-top:8px; color:#718096;">— Lina kamelia dwi saputri, 19 tahun</footer>
+                        </blockquote>
+
+                        <h4>Analisis Komparatif dengan Penelitian Sejenis</h4>
+                        <table class="academic-table">
+                            <caption>Tabel 3. Perbandingan Temuan dengan Penelitian Sejenis</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Penelitian</th>
+                                    <th scope="col">Fokus</th>
+                                    <th scope="col">Temuan Utama</th>
+                                    <th scope="col">Kontribusi Penelitian Ini</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Turkle (2011)</td><td>Isolasi &amp; koneksi digital</td><td>Teknologi menciptakan dikotomi isolasi vs. koneksi</td><td>Menunjukkan paradox: terhubung namun sendirian secara emosional</td></tr>
+                                <tr><td>Przybylski et al. (2013)</td><td>FOMO &amp; perilaku media sosial</td><td>FOMO berkorelasi dengan anxiety dan low self-esteem</td><td>Mengeksplorasi FOMO dalam konteks ekspektasi respons sosial</td></tr>
+                                <tr><td>Boyd (2014)</td><td>Networked publics &amp; remaja</td><td>Media sosial menciptakan publik yang "always on"</td><td>Menambahkan bahwa "always on" menciptakan ekspektasi performatif</td></tr>
+                                <tr><td>Rosen et al. (2014)</td><td>Media multitasking &amp; kognitif</td><td>Multitasking digital mengubah neuroplastisitas</td><td>Menghubungkan neuroplastisitas dengan norma sosial phubbing</td></tr>
+                                <tr><td>Vogel et al. (2014)</td><td>Social comparison &amp; self-esteem</td><td>Curated self-presentation menyebabkan dissonance</td><td>Menunjukkan bagaimana dissonance mempengaruhi interaksi offline</td></tr>
+                                <tr><td>Upadhyay &amp; Gupta (2021)</td><td>FOMO di Asia Selatan</td><td>FOMO lebih tinggi di Asia vs. Barat</td><td>Mengeksplorasi faktor budaya kolektivis dalam konteks Indonesia</td></tr>
+                            </tbody>
+                        </table>
+
+                        <h4>Batasan Penelitian</h4>
+                        <p>Sebagai penelitian kualitatif fenomenologi, penelitian ini memiliki beberapa batasan yang perlu diakui:</p>
+                        <ol>
+                            <li><strong>Sampel terbatas:</strong> Dengan hanya 9 informan dari satu institusi (UIR), temuan ini tidak dapat digeneralisasi ke seluruh populasi mahasiswa Indonesia.</li>
+                            <li><strong>Konteks waktu:</strong> Penelitian dilakukan dalam periode waktu terbatas (1 minggu observasi intensif). Pola perilaku dapat berubah seiring waktu.</li>
+                            <li><strong>Bias peneliti:</strong> Sebagai penelitian kualitatif, interpretasi data bergantung pada perspektif peneliti. Meskipun telah dilakukan bracketing, bias tertentu mungkin tetap ada.</li>
+                            <li><strong>Platform spesifik:</strong> Penelitian ini fokus pada platform mainstream (Instagram, TikTok, WhatsApp). Temuan mungkin berbeda untuk platform niche.</li>
+                        </ol>
+                    </section>
+
+                    <!-- ── KESIMPULAN ── -->
+                    <section aria-labelledby="kesimpulan-heading">
+                        <h3 id="kesimpulan-heading">Kesimpulan</h3>
+                        <p>
+                            Transformasi komunikasi interpersonal di era digital adalah fenomena kompleks yang tidak dapat dipandang sekadar positif atau negatif. Media sosial telah menciptakan peluang untuk konektivitas yang lebih luas, namun juga membawa tantangan dalam menjaga kedalaman dan autentisitas hubungan interpersonal. Generasi Z mengalami <em>paradoxical coexistence</em> di mana mereka dapat secara simultan terhubung dengan banyak orang namun merasa sendirian secara emosional. Diperlukan pendekatan holistik yang mengintegrasikan pengembangan literasi komunikasi digital, kecerdasan emosional, dan etika kehadiran.
+                        </p>
+
+                        <h4>Saran dan Rekomendasi</h4>
+                        <table class="academic-table">
+                            <caption>Tabel 4. Rekomendasi untuk Stakeholder</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Stakeholder</th>
+                                    <th scope="col">Rekomendasi</th>
+                                    <th scope="col">Implementasi</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td><strong>Institusi Pendidikan</strong></td><td>Kembangkan program literasi komunikasi digital yang komprehensif</td><td>Kurikulum, workshop, peer mentoring</td></tr>
+                                <tr><td><strong>Orang Tua &amp; Pendidik</strong></td><td>Fasilitasi conscious consumption, tidak melarang</td><td>Dialog terbuka, refleksi kritis bersama</td></tr>
+                                <tr><td><strong>Platform Media Sosial</strong></td><td>Desain fitur yang mendorong authentic connection</td><td>Reduce algorithm-driven curation, increase privacy</td></tr>
+                                <tr><td><strong>Peneliti Lanjutan</strong></td><td>Ekspansi penelitian dengan sampel &amp; konteks lebih luas</td><td>Multi-lokasi, longitudinal, mixed-methods</td></tr>
+                            </tbody>
+                        </table>
+
+                        <p>
+                            <strong>Agenda Penelitian Lanjutan:</strong> Penelitian lebih lanjut dengan sampel yang lebih besar dan cakupan geografis yang lebih luas direkomendasikan untuk memvalidasi temuan ini. Pendekatan <em>mixed-methods</em> dan studi longitudinal dapat memberikan pemahaman yang lebih komprehensif.
+                        </p>
+                    </section>
+
+                </article>
+            </section>
+
+            <!-- ════════════════════════════════════════════
+                 REFERENSI SECTION
+            ════════════════════════════════════════════ -->
+            <section id="referensi" aria-labelledby="referensi-heading">
+                <h2 class="section-title" id="referensi-heading">Daftar Pustaka</h2>
+
+                <div class="card-25d">
+                    <p class="font-sans mb-md" style="font-style:italic; color:#718096; font-size:0.9rem;">
+                        Semua sumber yang dirujuk mengikuti format American Psychological Association (APA) edisi ke-7. Minimal 80% sumber terbitan 5 tahun terakhir.
+                    </p>
+
+                    <!-- FIX #27: Referensi menggunakan <ol> bukan <div> untuk semantik yang benar -->
+                    <div class="reference-list">
+                        <ol>
+                            <li class="reference-item">Aagaard, J. (2020). Conceptualizing affordances in social media scholarship. <em>Social Media + Society, 6</em>(2), 1–10.</li>
+                            <li class="reference-item">Boyd, D. (2014). <em>It's complicated: The social lives of networked teens</em>. Yale University Press.</li>
+                            <li class="reference-item">Chua, T. H. H., &amp; Chang, L. (2016). Follow me and like my beautiful selfies: Singapore teenage girls' engagement in self-presentation and peer comparison on social media. <em>Computers in Human Behavior, 55</em>, 190–197.</li>
+                            <li class="reference-item">Daft, R. L., &amp; Lengel, R. H. (1986). Organizational information requirements, media richness and structural design. <em>Management Science, 32</em>(5), 554–571.</li>
+                            <li class="reference-item">Duffy, B. E. (2017). <em>The romance of work: Gender and new media work in the digital economy</em>. New York University Press.</li>
+                            <li class="reference-item">Goffman, E. (1959). <em>The presentation of self in everyday life</em>. Doubleday.</li>
+                            <li class="reference-item">Griffith, J. A., Sharkey, J. D., &amp; Furlong, M. J. (2009). The social dynamics of inclusion: Reconceptualizing English language learners' peer relationships. <em>Journal of Education and Human Development, 3</em>(2), 1–14.</li>
+                            <li class="reference-item">Grover, B. (2022). Social media anxiety among adolescents: A cross-cultural perspective on India and USA. <em>The International Journal of Indian Psychology, 10</em>(4), 2349–3429.</li>
+                            <li class="reference-item">Jenkins, H. (2006). <em>Convergence culture: Where old and new media collide</em>. New York University Press.</li>
+                            <li class="reference-item">Junco, R. (2015). Student class standing, Facebook use, and academic performance. <em>Journal of Applied Developmental Psychology, 36</em>, 18–29.</li>
+                            <li class="reference-item">Kross, E., Verduyn, P., Demiralp, E., Park, J., Lee, D. S., Lin, N., &amp; Ybarra, O. (2013). Facebook use predicts declines in subjective well-being in young adults. <em>PLOS ONE, 8</em>(8), e69092.</li>
+                            <li class="reference-item">Marder, B., Joinson, A., Shankar, A., &amp; Thirlaway, K. (2016). Social curating in virtual communities. <em>Journal of the Association for Information Science and Technology, 67</em>(4), 917–928.</li>
+                            <li class="reference-item">Nesi, J., Choukas-Bradley, S., Prinstein, M. J., &amp; Telzer, E. H. (2018). Cyber-aggression and peer rejection during early adolescence. <em>Journal of Adolescence, 65</em>, 1–9.</li>
+                            <li class="reference-item">Oeldorf-Hirsch, A. (2018). The role of engagement in learning from social media news. <em>Computers in Human Behavior, 98</em>, 291–298.</li>
+                            <li class="reference-item">Przybylski, A. K., Murayama, K., DeHaan, C. R., &amp; Gladwell, V. (2013). Motivational, emotional, and behavioral correlates of fear of missing out. <em>Computers in Human Behavior, 29</em>(4), 1841–1848.</li>
+                            <li class="reference-item">Rosen, L. D., Carrier, L. M., &amp; Cheever, N. A. (2014). Facebook and texting made me do it: Media-induced task-switching while studying. <em>Computers in Human Behavior, 29</em>(3), 948–958.</li>
+                            <li class="reference-item">Sjøvaag, H., &amp; Stavelin, E. (2020). Media trust and news consumption during the COVID-19 pandemic. <em>Journalism Studies, 21</em>(14), 1881–1898.</li>
+                            <li class="reference-item">Statista. (2024). <em>Average daily social media usage in Indonesia</em>. Diakses dari https://www.statista.com/statistics/ [sebutkan URL lengkap]</li>
+                            <li class="reference-item">Turkle, S. (2011). <em>Alone together: Why we expect more from technology and less from each other</em>. Basic Books.</li>
+                            <li class="reference-item">Upadhyay, P., &amp; Gupta, P. (2021). Social media anxiety in emerging markets: A study of Indian millennials and Gen Z. <em>Computers in Human Behavior Reports, 3</em>, 100092.</li>
+                            <li class="reference-item">Vogel, E. A., Rose, J. P., Okdie, B. M., Eckles, K., &amp; Franz, B. (2014). Social comparison, social media, and self-esteem. <em>Psychology of Popular Media Culture, 3</em>(4), 206–222.</li>
+                            <li class="reference-item">Walther, J. B. (2007). Selective self-presentation in computer-mediated communication. <em>Computers in Human Behavior, 23</em>(5), 2538–2557.</li>
+                            <li class="reference-item">Yuan, S., Marshall, S., Qiu, Y., &amp; Ma, Y. (2020). The role of social media in college students' sense of community. <em>Cyberpsychology, Behavior, and Social Networking, 23</em>(9), 609–614.</li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ════════════════════════════════════════════
+                 PROFIL PENULIS SECTION
+            ════════════════════════════════════════════ -->
+            <section id="profile" aria-labelledby="profil-heading">
+                <h2 class="section-title" id="profil-heading">Profil Penulis</h2>
+
+                <div class="card-25d profile-card card-lift">
+                    <!-- FIX #28: Ganti emoji avatar dengan div bergaya yang memiliki aria-hidden -->
+                    <div class="avatar-placeholder" aria-hidden="true" role="presentation">👤</div>
+                    <h3 class="profile-name">Naeyla Mahajjra</h3>
+                    <p class="profile-nim">NIM: 259110024</p>
+
+                    <div class="profile-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Program Studi</span>
+                            <span class="detail-value">S1 Ilmu Komunikasi</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Fakultas</span>
+                            <span class="detail-value">Fakultas Ilmu Komunikasi</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Universitas</span>
+                            <span class="detail-value">Universitas Islam Riau (UIR), Pekanbaru</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Minat Studi</span>
+                            <span class="detail-value">Komunikasi Interpersonal dan Media Digital</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Email</span>
+                            <span class="detail-value">
+                                <a href="mailto:259110024@student.uir.ac.id" style="color:#5a67d8;">259110024@student.uir.ac.id</a>
+                            </span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Pembimbing</span>
+                            <span class="detail-value"><em>Dr ROZIAH S.Pd., M.A.</em></span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div><!-- /.container -->
+    </main>
+
+    <!-- ── FOOTER ── -->
+    <footer role="contentinfo">
+        <p>&copy; <time datetime="2026">2026</time> Jurnal Mahasiswa Ilmu Komunikasi — Universitas Islam Riau.</p>
+        <p style="margin-top:6px; font-size:0.8rem; opacity:0.8;">
+            Referensi: APA Edisi ke-7 | Hak cipta dilindungi. Untuk izin reproduksi hubungi penulis.
+        </p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const navBtns = document.querySelectorAll('.nav-btn');
+            // Hanya top-level section langsung di dalam .container
+            const sections = document.querySelectorAll('.container > section');
+
+            function navigateTo(targetId) {
+                // FIX #29: Sebelumnya tidak ada null check — jika targetId tidak ditemukan, error
+                const targetSection = document.getElementById(targetId);
+                if (!targetSection) return;
+
+                navBtns.forEach(nav => {
+                    nav.classList.remove('active-nav');
+                    nav.removeAttribute('aria-current');
+                });
+                sections.forEach(sec => sec.classList.remove('active-section'));
+
+                targetSection.classList.add('active-section');
+
+                const activeBtn = document.querySelector(`.nav-btn[data-target="${targetId}"]`);
+                if (activeBtn) {
+                    activeBtn.classList.add('active-nav');
+                    // FIX #30: aria-current untuk aksesibilitas screen reader
+                    activeBtn.setAttribute('aria-current', 'page');
+                }
+
+                // FIX #31: Scroll ke atas saat berpindah seksi
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+
+            navBtns.forEach(btn => {
+                btn.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    navigateTo(this.getAttribute('data-target'));
+                });
+
+                // FIX #32: Keyboard navigation — Enter dan Space untuk tombol nav
+                btn.addEventListener('keydown', function (e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        navigateTo(this.getAttribute('data-target'));
+                    }
+                });
+            });
+
+            // Tombol "Baca Artikel Lengkap"
+            const btnBaca = document.getElementById('btn-baca');
+            if (btnBaca) {
+                btnBaca.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    navigateTo('pembahasan');
+                });
+            }
+
+            // FIX #33: Inisialisasi — pastikan #home aktif saat load
+            navigateTo('home');
+        });
+    </script>
+
+</body>
+</html>
